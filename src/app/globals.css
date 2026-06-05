@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-navy-200;
+  }
+
+  body {
+    @apply bg-navy-950 text-navy-50;
+  }
+
+  h1 {
+    @apply text-4xl font-bold tracking-tight;
+  }
+
+  h2 {
+    @apply text-3xl font-bold tracking-tight;
+  }
+
+  h3 {
+    @apply text-xl font-semibold;
+  }
+
+  p {
+    @apply text-navy-200;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center rounded-lg bg-lime-500 px-6 py-3 text-sm font-semibold text-navy-900 transition-all hover:bg-lime-400 active:scale-95;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center rounded-lg border-2 border-teal-500 bg-transparent px-6 py-3 text-sm font-semibold text-teal-400 transition-all hover:bg-teal-500/10 active:scale-95;
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center justify-center rounded-lg bg-transparent px-6 py-3 text-sm font-semibold text-navy-100 transition-all hover:bg-navy-900 active:scale-95;
+  }
+
+  .section-container {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+
+  .gradient-text {
+    @apply bg-gradient-to-r from-teal-400 via-lime-400 to-teal-400 bg-clip-text text-transparent;
+  }
+}
