@@ -1,0 +1,3 @@
+[submodule "stackora-labs"]
+	path = stackora-labs
+	url = https://github.com/Noorm4590/stackora-labs.git
