@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Mail, MessageCircle, Github, Linkedin, Twitter } from "lucide-react";
+import { Bot, Eye, Github, Linkedin, Mail, MessageCircle, Twitter } from "lucide-react";
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -8,27 +8,29 @@ export default function Footer() {
     <footer className="border-t border-navy-800 bg-navy-900">
       <div className="section-container py-12">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
-          {/* Brand */}
           <div>
-            <h3 className="text-lg font-bold text-white mb-3">Stackora Labs</h3>
+            <h3 className="flex items-center gap-2 text-lg font-bold text-white mb-3">
+              <Bot size={20} className="text-teal-400" />
+              Stackora AI
+            </h3>
             <p className="text-sm text-navy-300 mb-4">
-              Your idea. Our Stack. Shipped.
+              Agentic AI and computer vision SaaS, shipped.
             </p>
             <p className="text-xs text-navy-400">
-              Professional SaaS development studio transforming ideas into production-ready products.
+              We design, build, and deploy automation agents, vision pipelines,
+              and AI-native SaaS platforms.
             </p>
           </div>
 
-          {/* Quick Links */}
           <div>
-            <h4 className="font-semibold text-navy-50 mb-4">Product</h4>
+            <h4 className="font-semibold text-navy-50 mb-4">Services</h4>
             <ul className="space-y-2">
               <li>
                 <Link
                   href="/marketplace"
                   className="text-sm text-navy-300 hover:text-teal-400 transition-colors"
                 >
-                  Marketplace
+                  AI Solutions
                 </Link>
               </li>
               <li>
@@ -36,7 +38,7 @@ export default function Footer() {
                   href="/how-it-works"
                   className="text-sm text-navy-300 hover:text-teal-400 transition-colors"
                 >
-                  How it Works
+                  Delivery Model
                 </Link>
               </li>
               <li>
@@ -44,13 +46,12 @@ export default function Footer() {
                   href="/start-project"
                   className="text-sm text-navy-300 hover:text-teal-400 transition-colors"
                 >
-                  Start Project
+                  Start AI Project
                 </Link>
               </li>
             </ul>
           </div>
 
-          {/* Company */}
           <div>
             <h4 className="font-semibold text-navy-50 mb-4">Company</h4>
             <ul className="space-y-2">
@@ -75,13 +76,12 @@ export default function Footer() {
                   href="#"
                   className="text-sm text-navy-300 hover:text-teal-400 transition-colors"
                 >
-                  Blog
+                  AI Playbooks
                 </a>
               </li>
             </ul>
           </div>
 
-          {/* Contact */}
           <div>
             <h4 className="font-semibold text-navy-50 mb-4">Get in Touch</h4>
             <div className="space-y-2">
@@ -101,14 +101,17 @@ export default function Footer() {
                 <MessageCircle size={16} />
                 WhatsApp
               </a>
+              <p className="flex items-center gap-2 text-sm text-navy-300">
+                <Eye size={16} />
+                Vision audits and agent pilots
+              </p>
             </div>
           </div>
         </div>
 
-        {/* Social Links */}
         <div className="border-t border-navy-800 pt-8 flex flex-col md:flex-row items-center justify-between">
           <p className="text-xs text-navy-400">
-            © {currentYear} Stackora Labs. All rights reserved.
+            © {currentYear} Stackora AI. All rights reserved.
           </p>
           <div className="flex gap-4 mt-4 md:mt-0">
             <a

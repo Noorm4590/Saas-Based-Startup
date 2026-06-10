@@ -2,15 +2,16 @@
 
 import Link from "next/link";
 import { useState } from "react";
-import { Menu, X } from "lucide-react";
+import { Bot, Menu, X } from "lucide-react";
+import ThemeToggle from "./ThemeToggle";
 
 export default function Navigation() {
   const [isOpen, setIsOpen] = useState(false);
 
   const navLinks = [
     { href: "/", label: "Home" },
-    { href: "/marketplace", label: "Marketplace" },
-    { href: "/how-it-works", label: "How it Works" },
+    { href: "/marketplace", label: "AI Solutions" },
+    { href: "/how-it-works", label: "Delivery Model" },
     { href: "/about", label: "About" },
     { href: "/contact", label: "Contact" },
   ];
@@ -22,11 +23,11 @@ export default function Navigation() {
           {/* Logo */}
           <Link href="/" className="flex items-center gap-2">
             <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-gradient-to-br from-teal-400 to-lime-500">
-              <span className="text-xs font-bold text-navy-950">SL</span>
+              <Bot size={18} className="text-navy-950" />
             </div>
             <div className="hidden sm:block">
-              <h1 className="text-lg font-bold text-white">Stackora Labs</h1>
-              <p className="text-xs text-teal-400">Your idea. Our Stack. Shipped.</p>
+              <h1 className="text-lg font-bold text-white">Stackora AI</h1>
+              <p className="text-xs text-teal-400">Agentic AI and vision SaaS</p>
             </div>
           </Link>
 
@@ -44,19 +45,24 @@ export default function Navigation() {
           </div>
 
           {/* CTA Button */}
-          <div className="hidden md:block">
+          <div className="hidden md:flex items-center gap-3">
+            <ThemeToggle />
             <Link href="/start-project" className="btn-primary">
-              Start Project
+              Build AI SaaS
             </Link>
           </div>
 
           {/* Mobile Menu Button */}
-          <button
-            onClick={() => setIsOpen(!isOpen)}
-            className="md:hidden p-2 text-navy-200 hover:text-teal-400 transition-colors"
-          >
-            {isOpen ? <X size={24} /> : <Menu size={24} />}
-          </button>
+          <div className="flex items-center gap-2 md:hidden">
+            <ThemeToggle />
+            <button
+              onClick={() => setIsOpen(!isOpen)}
+              className="p-2 text-navy-200 hover:text-teal-400 transition-colors"
+              aria-label="Toggle navigation"
+            >
+              {isOpen ? <X size={24} /> : <Menu size={24} />}
+            </button>
+          </div>
         </div>
 
         {/* Mobile Navigation */}
@@ -78,7 +84,7 @@ export default function Navigation() {
                 onClick={() => setIsOpen(false)}
                 className="btn-primary mt-4 w-full text-center"
               >
-                Start Project
+                Build AI SaaS
               </Link>
             </div>
           </div>

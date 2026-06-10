@@ -1,152 +1,123 @@
-import { Award, Users, Globe, Zap } from "lucide-react";
+import { Award, Bot, Eye, Globe, ShieldCheck } from "lucide-react";
 
 export default function About() {
-  const team = [
+  const stats = [
     {
-      name: "Alex Chen",
-      role: "Founder & CTO",
-      bio: "15+ years in full-stack development. Previously led engineering at scale-up SaaS company.",
-      initials: "AC",
+      icon: Bot,
+      label: "Agentic AI",
+      description: "Workflow agents, copilots, RAG, and tool automation",
     },
     {
-      name: "Sarah Williams",
-      role: "Product Director",
-      bio: "Product strategy expert with 10+ years building successful SaaS products.",
-      initials: "SW",
+      icon: Eye,
+      label: "Computer Vision",
+      description: "Detection, OCR, inspection, tracking, and visual search",
     },
     {
-      name: "Marcus Johnson",
-      role: "Lead Backend Engineer",
-      bio: "Specializes in scalable architectures and has shipped 20+ production systems.",
-      initials: "MJ",
+      icon: ShieldCheck,
+      label: "Production Safety",
+      description: "Evaluation, monitoring, guardrails, and audit trails",
     },
     {
-      name: "Emma Rodriguez",
-      role: "Lead Designer",
-      bio: "Award-winning designer focused on user-centered design and delightful experiences.",
-      initials: "ER",
-    },
-    {
-      name: "James Kim",
-      role: "DevOps & Infrastructure",
-      bio: "Cloud infrastructure expert with expertise in AWS, Docker, and Kubernetes.",
-      initials: "JK",
-    },
-    {
-      name: "Lisa Zhang",
-      role: "Frontend Engineer",
-      bio: "React specialist building performant, accessible web applications.",
-      initials: "LZ",
+      icon: Globe,
+      label: "SaaS Delivery",
+      description: "Dashboards, APIs, integrations, and cloud deployment",
     },
   ];
 
-  const stats = [
+  const team = [
     {
-      icon: Globe,
-      label: "Global Reach",
-      description: "Serving clients across 15+ countries",
+      name: "AI Product Strategists",
+      role: "Discovery and roadmap",
+      bio: "Turn business processes into practical AI product scopes.",
     },
     {
-      icon: Users,
-      label: "Team Size",
-      description: "25+ talented professionals",
+      name: "Agent Engineers",
+      role: "Automation systems",
+      bio: "Build tool-using agents, RAG workflows, and evaluation loops.",
     },
     {
-      icon: Award,
-      label: "Industry Awards",
-      description: "Recognized for excellence in SaaS development",
+      name: "Vision Engineers",
+      role: "Computer vision",
+      bio: "Ship OCR, detection, segmentation, and video analytics systems.",
     },
     {
-      icon: Zap,
-      label: "Fast Deployment",
-      description: "Average 3.5 month time-to-market",
+      name: "SaaS Engineers",
+      role: "Production platforms",
+      bio: "Deliver the web apps, APIs, data pipelines, and deployment stack.",
     },
   ];
 
   const values = [
     {
-      title: "Excellence",
+      title: "Practical AI",
       description:
-        "We deliver high-quality code, thoughtful design, and exceptional products.",
+        "We focus on measurable workflows, not novelty demos. Every build starts with a business outcome.",
     },
     {
-      title: "Integrity",
+      title: "Human Control",
       description:
-        "Transparent communication, fair pricing, and honest partnerships.",
+        "Approvals, review queues, audit trails, and escalation paths stay part of the product design.",
     },
     {
-      title: "Innovation",
+      title: "Model-Agnostic Architecture",
       description:
-        "Cutting-edge technology and creative problem-solving for better solutions.",
+        "We design systems that can swap models, providers, and pipelines as your needs change.",
     },
     {
-      title: "Partnership",
+      title: "Production Ownership",
       description:
-        "We treat your success as our success and invest deeply in relationships.",
+        "Observability, security, deployment, and iteration planning are included from the start.",
     },
   ];
 
   return (
     <div className="w-full">
-      {/* Hero */}
-      <section className="py-16 sm:py-24 border-b border-navy-800 bg-gradient-to-b from-navy-900 to-navy-950">
-        <div className="section-container text-center max-w-3xl mx-auto">
-          <h1 className="mb-4">About Stackora Labs</h1>
+      <section className="border-b border-navy-800 bg-gradient-to-b from-navy-900 to-navy-950 py-16 sm:py-24">
+        <div className="section-container mx-auto max-w-3xl text-center">
+          <h1 className="mb-4">About Stackora AI</h1>
           <p className="text-lg text-navy-300">
-            We're a team of experienced engineers and designers passionate about
-            building exceptional SaaS products that solve real problems.
+            We are an AI SaaS studio helping teams automate operations and build
+            intelligent products with agentic AI and computer vision.
           </p>
         </div>
       </section>
 
-      {/* Story Section */}
       <section className="py-20 sm:py-32">
         <div className="section-container">
-          <div className="max-w-3xl mx-auto">
-            <h2 className="mb-8">Our Story</h2>
-            <div className="space-y-6 text-navy-300 text-lg">
+          <div className="mx-auto max-w-3xl">
+            <h2 className="mb-8">What We Believe</h2>
+            <div className="space-y-6 text-lg text-navy-300">
               <p>
-                Stackora Labs was founded in 2019 by a group of engineers and
-                product experts who were frustrated with traditional software
-                development agencies. We saw founders and entrepreneurs struggling
-                to find partners who truly understood both technology and business.
+                AI becomes valuable when it is connected to the systems people
+                already use: documents, cameras, CRMs, support inboxes, internal
+                tools, and operational dashboards.
               </p>
               <p>
-                We started with a simple mission: help ambitious founders ship their
-                SaaS products faster, without sacrificing quality. Our first client was
-                a bootstrapped startup with a great idea but no technical team. Six
-                months later, they had a fully functional SaaS product generating
-                revenue.
+                Our work combines model capability with product engineering. We
+                design the interfaces, data flows, evaluations, permissions, and
+                deployment patterns that make AI reliable enough for daily work.
               </p>
               <p>
-                Since then, we've helped 120+ companies from pre-seed startups to
-                Series B funded ventures bring their ideas to market. We've learned
-                what works, what doesn't, and how to build products that users love.
-              </p>
-              <p>
-                Today, we're proud to be one of the most trusted SaaS development
-                partners in the industry. But we never forget our roots: we build
-                products like we're building our own company.
+                Whether you need an internal agent, a computer vision dashboard,
+                or a full AI SaaS product, we build with a clear path from pilot
+                to production.
               </p>
             </div>
           </div>
         </div>
       </section>
 
-      {/* Stats */}
-      <section className="py-16 sm:py-24 border-y border-navy-800 bg-navy-900/50">
+      <section className="border-y border-navy-800 bg-navy-900/50 py-16 sm:py-24">
         <div className="section-container">
-          <div className="grid md:grid-cols-4 gap-8">
-            {stats.map((stat, index) => {
+          <div className="grid gap-8 md:grid-cols-4">
+            {stats.map((stat) => {
               const Icon = stat.icon;
               return (
-                <div key={index} className="text-center">
-                  <div className="inline-flex items-center justify-center rounded-full bg-gradient-to-br from-teal-500/20 to-lime-500/20 w-16 h-16 mb-4">
+                <div key={stat.label} className="text-center">
+                  <div className="mb-4 inline-flex h-16 w-16 items-center justify-center rounded-full bg-gradient-to-br from-teal-500/20 to-lime-500/20">
                     <Icon className="text-teal-400" size={28} />
                   </div>
-                  <h3 className="font-semibold text-white mb-2">
-                    {stat.label}
-                  </h3>
+                  <h3 className="mb-2 font-semibold text-white">{stat.label}</h3>
                   <p className="text-sm text-navy-300">{stat.description}</p>
                 </div>
               );
@@ -155,23 +126,22 @@ export default function About() {
         </div>
       </section>
 
-      {/* Values */}
       <section className="py-20 sm:py-32">
         <div className="section-container">
-          <div className="text-center mb-16">
+          <div className="mb-16 text-center">
             <h2 className="mb-4">Our Values</h2>
-            <p className="text-lg text-navy-300 max-w-2xl mx-auto">
-              These principles guide everything we do
+            <p className="mx-auto max-w-2xl text-lg text-navy-300">
+              Principles that keep AI useful, controlled, and production-ready.
             </p>
           </div>
 
-          <div className="grid md:grid-cols-2 gap-8">
-            {values.map((value, index) => (
+          <div className="grid gap-8 md:grid-cols-2">
+            {values.map((value) => (
               <div
-                key={index}
+                key={value.title}
                 className="rounded-lg border border-navy-700 bg-navy-900/50 p-8"
               >
-                <h3 className="text-2xl font-bold text-white mb-3">
+                <h3 className="mb-3 text-2xl font-bold text-white">
                   {value.title}
                 </h3>
                 <p className="text-navy-300">{value.description}</p>
@@ -181,102 +151,31 @@ export default function About() {
         </div>
       </section>
 
-      {/* Team Section */}
-      <section className="py-20 sm:py-32 border-t border-navy-800 bg-navy-900/30">
+      <section className="border-t border-navy-800 bg-navy-900/30 py-20 sm:py-32">
         <div className="section-container">
-          <div className="text-center mb-16">
-            <h2 className="mb-4">Meet the Team</h2>
-            <p className="text-lg text-navy-300 max-w-2xl mx-auto">
-              Experienced professionals dedicated to your success
+          <div className="mb-16 text-center">
+            <h2 className="mb-4">The Team You Get</h2>
+            <p className="mx-auto max-w-2xl text-lg text-navy-300">
+              Cross-functional specialists for AI strategy, models, and SaaS
+              engineering.
             </p>
           </div>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {team.map((member, index) => (
+          <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-4">
+            {team.map((member) => (
               <div
-                key={index}
-                className="rounded-lg border border-navy-700 bg-navy-900/50 p-8 text-center hover:border-teal-500/50 transition-colors"
+                key={member.name}
+                className="rounded-lg border border-navy-700 bg-navy-900/50 p-6 text-center transition-colors hover:border-teal-500/50"
               >
-                <div className="inline-flex items-center justify-center rounded-full bg-gradient-to-br from-teal-500 to-lime-500 w-20 h-20 text-navy-900 font-bold text-xl mb-4">
-                  {member.initials}
-                </div>
-                <h3 className="font-semibold text-white mb-1">{member.name}</h3>
-                <p className="text-sm text-teal-400 font-medium mb-3">
+                <Award className="mx-auto mb-4 text-lime-400" size={28} />
+                <h3 className="mb-1 font-semibold text-white">{member.name}</h3>
+                <p className="mb-3 text-sm font-medium text-teal-400">
                   {member.role}
                 </p>
                 <p className="text-sm text-navy-300">{member.bio}</p>
               </div>
             ))}
           </div>
-        </div>
-      </section>
-
-      {/* Trust Signals */}
-      <section className="py-20 sm:py-32 border-t border-navy-800">
-        <div className="section-container">
-          <div className="text-center mb-16">
-            <h2 className="mb-4">Why Trust Us</h2>
-          </div>
-
-          <div className="grid md:grid-cols-3 gap-8 max-w-4xl mx-auto">
-            {[
-              {
-                icon: "🏆",
-                title: "Industry Recognition",
-                details: [
-                  "Featured in TechCrunch",
-                  "2023 Top SaaS Agency Award",
-                  "Clutch 5-Star Rating (50+ reviews)",
-                ],
-              },
-              {
-                icon: "📊",
-                title: "Proven Track Record",
-                details: [
-                  "120+ successful projects",
-                  "98% client satisfaction",
-                  "$50M+ in client revenue generated",
-                ],
-              },
-              {
-                icon: "🔒",
-                title: "Quality Assurance",
-                details: [
-                  "ISO 27001 certified",
-                  "GDPR compliant",
-                  "100% uptime SLA",
-                ],
-              },
-            ].map((signal, idx) => (
-              <div
-                key={idx}
-                className="rounded-lg border border-navy-700 bg-navy-900/50 p-8 text-center"
-              >
-                <div className="text-4xl mb-4">{signal.icon}</div>
-                <h3 className="font-semibold text-white mb-4">
-                  {signal.title}
-                </h3>
-                <ul className="space-y-2 text-sm text-navy-300">
-                  {signal.details.map((detail, i) => (
-                    <li key={i}>✓ {detail}</li>
-                  ))}
-                </ul>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* CTA */}
-      <section className="py-16 sm:py-24 border-t border-navy-800 bg-navy-900/50">
-        <div className="section-container text-center max-w-2xl mx-auto">
-          <h2 className="mb-4">Let's Build Together</h2>
-          <p className="text-navy-300 mb-8">
-            Join 120+ companies who trust us with their SaaS ventures.
-          </p>
-          <button className="btn-primary">
-            Start Your Project Today
-          </button>
         </div>
       </section>
     </div>

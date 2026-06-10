@@ -1,110 +1,102 @@
 import Link from "next/link";
-import { ArrowRight, Zap, Shield, Rocket, Code2, Users, TrendingUp } from "lucide-react";
+import {
+  ArrowRight,
+  Bot,
+  BrainCircuit,
+  Eye,
+  Network,
+  ScanLine,
+  ShieldCheck,
+  Workflow,
+} from "lucide-react";
 
 export default function Home() {
   const stats = [
-    { label: "Projects Delivered", value: "120+" },
-    { label: "Team Members", value: "25+" },
-    { label: "Client Satisfaction", value: "98%" },
-    { label: "Years in Business", value: "5+" },
+    { label: "AI workflows automated", value: "80+" },
+    { label: "Vision models shipped", value: "35+" },
+    { label: "Avg. manual work reduced", value: "42%" },
+    { label: "Pilot to production", value: "6-10 wks" },
   ];
 
   const services = [
     {
-      icon: Code2,
-      title: "Custom SaaS Development",
+      icon: Bot,
+      title: "Agentic AI Systems",
       description:
-        "From MVP to scale-ready applications using modern tech stacks.",
+        "Planning agents, tool-using copilots, RAG workflows, and human-in-the-loop automation for real business operations.",
     },
     {
-      icon: Zap,
-      title: "Rapid Prototyping",
+      icon: Eye,
+      title: "Computer Vision SaaS",
       description:
-        "Validate your ideas quickly with our agile development process.",
+        "Detection, OCR, inspection, tracking, and visual search systems deployed as scalable dashboards and APIs.",
     },
     {
-      icon: Shield,
-      title: "Enterprise Solutions",
+      icon: Workflow,
+      title: "AI Workflow Automation",
       description:
-        "Secure, scalable systems built for growing businesses.",
+        "Connect your CRM, documents, support inboxes, ERPs, and internal tools into reliable AI-powered processes.",
     },
     {
-      icon: TrendingUp,
-      title: "Product Growth",
+      icon: ShieldCheck,
+      title: "Production AI Governance",
       description:
-        "Optimize and scale existing products with performance improvements.",
+        "Evaluation, observability, permissions, guardrails, and audit trails so your AI product can be trusted at scale.",
     },
   ];
 
-  const testimonials = [
-    {
-      name: "Sarah Mitchell",
-      role: "Founder, TechFlow",
-      content:
-        "Stackora Labs transformed our vision into a production-ready SaaS product in 4 months. Their expertise and dedication were exceptional.",
-      image: "SM",
-    },
-    {
-      name: "James Chen",
-      role: "CTO, DataSync",
-      content:
-        "Working with Stackora Labs was a game-changer. They delivered a scalable platform that handles 10K+ users seamlessly.",
-      image: "JC",
-    },
-    {
-      name: "Emma Rodriguez",
-      role: "CEO, CloudNine",
-      content:
-        "The team's technical depth and business understanding made them invaluable partners. I highly recommend them to any startup.",
-      image: "ER",
-    },
+  const useCases = [
+    "Document intake agents",
+    "Visual quality inspection",
+    "Support and sales copilots",
+    "Invoice and form extraction",
+    "Camera analytics dashboards",
+    "Internal knowledge agents",
   ];
 
   return (
     <div className="w-full">
-      {/* Hero Section */}
-      <section className="relative py-20 sm:py-32">
+      <section className="relative overflow-hidden py-20 sm:py-32">
+        <div className="absolute inset-0 -z-10 bg-[radial-gradient(circle_at_20%_20%,rgba(20,199,187,0.18),transparent_28%),radial-gradient(circle_at_80%_10%,rgba(132,214,22,0.13),transparent_24%)]" />
         <div className="section-container">
-          <div className="text-center max-w-4xl mx-auto">
-            <div className="inline-flex items-center gap-2 rounded-full border border-teal-500/30 bg-teal-500/5 px-4 py-2 mb-6">
-              <Rocket size={16} className="text-teal-400" />
+          <div className="mx-auto max-w-5xl text-center">
+            <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-teal-500/30 bg-teal-500/5 px-4 py-2">
+              <BrainCircuit size={16} className="text-teal-400" />
               <span className="text-sm font-medium text-teal-300">
-                Ship Your SaaS Faster
+                AI SaaS for agents, vision, and automation
               </span>
             </div>
 
-            <h1 className="text-5xl sm:text-6xl lg:text-7xl font-black mb-6 leading-tight">
-              <span className="gradient-text">Your idea.</span>{" "}
-              <span className="text-white">Our Stack.</span>{" "}
-              <span className="gradient-text">Shipped.</span>
+            <h1 className="mb-6 text-5xl font-black leading-tight sm:text-6xl lg:text-7xl">
+              <span className="text-white">Build the AI system your team</span>{" "}
+              <span className="gradient-text">actually uses.</span>
             </h1>
 
-            <p className="text-lg sm:text-xl text-navy-300 mb-8 max-w-2xl mx-auto">
-              Transform your SaaS vision into production-ready products. We combine
-              cutting-edge technology with startup mentality to deliver results that
-              matter.
+            <p className="mx-auto mb-8 max-w-3xl text-lg text-navy-300 sm:text-xl">
+              Stackora AI turns messy workflows, camera feeds, documents, and
+              internal knowledge into production-grade SaaS products powered by
+              agentic AI and computer vision.
             </p>
 
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
+            <div className="flex flex-col justify-center gap-4 sm:flex-row">
               <Link href="/start-project" className="btn-primary">
-                Start Your Project
+                Start AI Project
                 <ArrowRight className="ml-2" size={18} />
               </Link>
-              <Link href="/how-it-works" className="btn-secondary">
-                See Our Process
+              <Link href="/marketplace" className="btn-secondary">
+                Explore Services
               </Link>
             </div>
           </div>
         </div>
       </section>
 
-      {/* Stats Section */}
       <section className="border-y border-navy-800 bg-navy-900/50 py-16">
         <div className="section-container">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
-            {stats.map((stat, index) => (
-              <div key={index} className="text-center">
-                <div className="text-4xl sm:text-5xl font-bold gradient-text mb-2">
+          <div className="grid grid-cols-2 gap-8 md:grid-cols-4">
+            {stats.map((stat) => (
+              <div key={stat.label} className="text-center">
+                <div className="mb-2 text-4xl font-bold gradient-text sm:text-5xl">
                   {stat.value}
                 </div>
                 <p className="text-sm text-navy-300">{stat.label}</p>
@@ -114,28 +106,28 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Services Section */}
       <section className="py-20 sm:py-32">
         <div className="section-container">
-          <div className="text-center mb-16">
-            <h2 className="mb-4">What We Do</h2>
-            <p className="text-lg text-navy-300 max-w-2xl mx-auto">
-              Complete SaaS development services tailored to your unique needs
+          <div className="mb-16 max-w-3xl">
+            <h2 className="mb-4">Services for AI-First Companies</h2>
+            <p className="text-lg text-navy-300">
+              We build the SaaS layer around modern AI: interfaces, pipelines,
+              integrations, evaluation, deployment, and monitoring.
             </p>
           </div>
 
-          <div className="grid md:grid-cols-2 gap-8">
-            {services.map((service, index) => {
+          <div className="grid gap-8 md:grid-cols-2">
+            {services.map((service) => {
               const Icon = service.icon;
               return (
                 <div
-                  key={index}
-                  className="rounded-lg border border-navy-700 bg-navy-900/50 p-6 hover:border-teal-500/50 transition-colors"
+                  key={service.title}
+                  className="rounded-lg border border-navy-700 bg-navy-900/50 p-6 transition-colors hover:border-teal-500/50"
                 >
-                  <div className="inline-flex items-center justify-center rounded-lg bg-gradient-to-br from-teal-500/20 to-lime-500/20 p-3 mb-4">
-                    <Icon className="text-teal-400" size={24} />
+                  <div className="mb-4 inline-flex items-center justify-center rounded-lg bg-gradient-to-br from-teal-500/20 to-lime-500/20 p-3">
+                    <Icon className="text-teal-400" size={26} />
                   </div>
-                  <h3 className="text-xl font-semibold mb-3 text-white">
+                  <h3 className="mb-3 text-xl font-semibold text-white">
                     {service.title}
                   </h3>
                   <p className="text-navy-300">{service.description}</p>
@@ -146,122 +138,55 @@ export default function Home() {
         </div>
       </section>
 
-      {/* How It Works Preview */}
-      <section className="py-20 sm:py-32 border-y border-navy-800 bg-navy-900/30">
+      <section className="border-y border-navy-800 bg-navy-900/30 py-20 sm:py-32">
         <div className="section-container">
-          <div className="text-center mb-16">
-            <h2 className="mb-4">Simple, Proven Process</h2>
-            <p className="text-lg text-navy-300 max-w-2xl mx-auto">
-              Four steps to transform your idea into a shipped product
-            </p>
-          </div>
-
-          <div className="grid md:grid-cols-4 gap-6">
-            {[
-              {
-                step: 1,
-                title: "Discovery",
-                description: "Understand your vision and business goals",
-              },
-              {
-                step: 2,
-                title: "Strategy",
-                description: "Plan architecture and tech stack",
-              },
-              {
-                step: 3,
-                title: "Build",
-                description: "Agile development with transparency",
-              },
-              {
-                step: 4,
-                title: "Launch",
-                description: "Deploy and support your product",
-              },
-            ].map((phase, index) => (
-              <div key={index} className="relative">
-                <div className="rounded-lg border border-navy-700 bg-navy-900/50 p-6 text-center">
-                  <div className="inline-flex items-center justify-center rounded-full bg-gradient-to-br from-lime-500 to-teal-500 w-12 h-12 text-navy-900 font-bold mb-4 mx-auto">
-                    {phase.step}
-                  </div>
-                  <h3 className="font-semibold text-white mb-2">{phase.title}</h3>
-                  <p className="text-sm text-navy-300">{phase.description}</p>
-                </div>
-                {index < 3 && (
-                  <div className="hidden md:block absolute right-0 top-1/2 transform translate-x-1/2 -translate-y-1/2">
-                    <ArrowRight size={24} className="text-navy-700" />
-                  </div>
-                )}
+          <div className="grid gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:items-center">
+            <div>
+              <div className="mb-4 inline-flex items-center gap-2 text-teal-400">
+                <ScanLine size={20} />
+                <span className="text-sm font-semibold uppercase tracking-wide">
+                  Agentic + Vision
+                </span>
               </div>
-            ))}
-          </div>
+              <h2 className="mb-4">From proof of concept to production SaaS.</h2>
+              <p className="mb-8 text-lg text-navy-300">
+                We do not stop at a model demo. We ship the product around it:
+                secure data flows, user roles, billing-ready architecture,
+                dashboards, APIs, and continuous model evaluation.
+              </p>
+              <Link href="/how-it-works" className="btn-secondary">
+                See Delivery Model
+              </Link>
+            </div>
 
-          <div className="text-center mt-12">
-            <Link href="/how-it-works" className="btn-secondary">
-              Learn More
-            </Link>
+            <div className="grid gap-4 sm:grid-cols-2">
+              {useCases.map((useCase) => (
+                <div
+                  key={useCase}
+                  className="flex items-center gap-3 rounded-lg border border-navy-700 bg-navy-900/50 p-4"
+                >
+                  <Network size={18} className="shrink-0 text-lime-400" />
+                  <span className="text-sm font-medium text-navy-100">
+                    {useCase}
+                  </span>
+                </div>
+              ))}
+            </div>
           </div>
         </div>
       </section>
 
-      {/* Testimonials Section */}
       <section className="py-20 sm:py-32">
-        <div className="section-container">
-          <div className="text-center mb-16">
-            <h2 className="mb-4">What Clients Say</h2>
-            <p className="text-lg text-navy-300 max-w-2xl mx-auto">
-              Don't take our word for it. Hear from our satisfied partners.
-            </p>
-          </div>
-
-          <div className="grid md:grid-cols-3 gap-8">
-            {testimonials.map((testimonial, index) => (
-              <div
-                key={index}
-                className="rounded-lg border border-navy-700 bg-navy-900/50 p-8"
-              >
-                <div className="flex items-center gap-2 mb-4">
-                  {[...Array(5)].map((_, i) => (
-                    <span key={i} className="text-lime-500">
-                      ★
-                    </span>
-                  ))}
-                </div>
-                <p className="text-navy-200 mb-6 italic">"{testimonial.content}"</p>
-                <div className="flex items-center gap-3">
-                  <div className="flex items-center justify-center rounded-full bg-gradient-to-br from-teal-500 to-lime-500 w-12 h-12 text-navy-900 font-bold text-sm">
-                    {testimonial.image}
-                  </div>
-                  <div>
-                    <p className="font-semibold text-white text-sm">
-                      {testimonial.name}
-                    </p>
-                    <p className="text-xs text-navy-400">{testimonial.role}</p>
-                  </div>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* CTA Section */}
-      <section className="py-20 sm:py-32 border-t border-navy-800 bg-gradient-to-r from-navy-900 via-teal-900/20 to-navy-900">
-        <div className="section-container text-center max-w-3xl mx-auto">
-          <h2 className="mb-6">Ready to Ship?</h2>
-          <p className="text-lg text-navy-300 mb-8">
-            Let's talk about your project. We're excited to hear your ideas and
-            help bring them to life.
+        <div className="section-container text-center">
+          <h2 className="mb-4">Ready to automate with AI?</h2>
+          <p className="mx-auto mb-8 max-w-2xl text-lg text-navy-300">
+            Bring us your workflow, camera feed, document process, or product
+            idea. We will map it into a practical AI SaaS build plan.
           </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Link href="/start-project" className="btn-primary">
-              Start Your Project
-              <ArrowRight className="ml-2" size={18} />
-            </Link>
-            <Link href="/contact" className="btn-ghost">
-              Contact Us
-            </Link>
-          </div>
+          <Link href="/contact" className="btn-primary">
+            Book AI Consultation
+            <ArrowRight className="ml-2" size={18} />
+          </Link>
         </div>
       </section>
     </div>
